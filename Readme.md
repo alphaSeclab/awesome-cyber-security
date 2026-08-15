@@ -1219,7 +1219,7 @@ for the Linux desktop
 
 - [**11306**星][2d] [Py] [owasp/cheatsheetseries](https://github.com/owasp/cheatsheetseries) The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.
 - [**5084**星][7d] [HTML] [owasp/owasp-mstg](https://github.com/owasp/owasp-mstg) 关于移动App安全开发、测试和逆向的相近手册
-- [**2434**星][13d] [Go] [owasp/amass](https://github.com/owasp/amass) In-depth Attack Surface Mapping and Asset Discovery
+- [**2434**星][13d] [Go] [owasp/amass](https://github.com/owasp-amass/amass) In-depth Attack Surface Mapping and Asset Discovery
 - [**1964**星][10d] [Perl] [spiderlabs/owasp-modsecurity-crs](https://github.com/spiderlabs/owasp-modsecurity-crs) OWASP ModSecurity Core Rule Set (CRS) Project (Official Repository)
 - [**1417**星][3m] [HTML] [owasp/top10](https://github.com/owasp/top10) Official OWASP Top 10 Document Repository
 - [**1056**星][3m] [HTML] [owasp/nodegoat](https://github.com/owasp/nodegoat) 学习OWASP安全威胁Top10如何应用到Web App的，以及如何处理
@@ -1700,6 +1700,7 @@ for the Linux desktop
 
 
 - [**3033**星][4d] [Py] [twintproject/twint](https://github.com/twintproject/twint) An advanced Twitter scraping & OSINT tool written in Python that doesn't use Twitter's API, allowing you to scrape a user's followers, following, Tweets and more while evading most API limitations.
+- [**0**星][t] [Py] [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) Independent X (Twitter) data API for search, follower export, monitors, and MCP.
 
 
 #### <a id="8d1ae776898748b8249132e822f6c919"></a>Github
